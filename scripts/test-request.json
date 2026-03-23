@@ -1,0 +1,10 @@
+{
+  "model": "claude-4-5-sonnet",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Say hello in one word!"
+    }
+  ],
+  "max_tokens": 10
+}
